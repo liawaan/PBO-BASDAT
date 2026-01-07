@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Sistem Parkir</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚗 Dashboard Sistem Parkir</h1>
+            <p class="subtitle">Monitoring Real-time Parkir Otomatis</p>
+        </header>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-icon">🅿️</div>
+                <div class="stat-value" id="totalSlots">-</div>
+                <div class="stat-label">Total Slot Parkir</div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">🚙</div>
+                <div class="stat-value" id="occupiedSlots">-</div>
+                <div class="stat-label">Slot Terisi</div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">✅</div>
+                <div class="stat-value" id="availableSlots">-</div>
+                <div class="stat-label">Slot Tersedia</div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">💰</div>
+                <div class="stat-value" id="todayRevenue">Rp 0</div>
+                <div class="stat-label">Pendapatan Hari Ini</div>
+            </div>
+        </div>
+
+        <div class="content-grid">
+            <div class="panel">
+                <h2 class="panel-title">📊 Kendaraan Parkir Aktif</h2>
+                <div class="table-container" id="activeSessionsContainer">
+                    <div class="loading">Memuat data...</div>
+                </div>
+            </div>
+
+            <div class="panel">
+                <h2 class="panel-title">📜 Log Aktivitas Terbaru</h2>
+                <div id="logsContainer">
+                    <div class="loading">Memuat data...</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="panel">
+            <h2 class="panel-title">💳 Daftar Kartu RFID Terdaftar</h2>
+            <div class="table-container" id="cardsContainer">
+                <div class="loading">Memuat data...</div>
+            </div>
+        </div>
+
+        <button class="refresh-btn" onclick="loadAllData()" title="Refresh Data">🔄</button>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+</body>
+</html>

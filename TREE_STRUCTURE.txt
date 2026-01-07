@@ -1,0 +1,88 @@
+📂 PBO-BASDAT (Parking System Project)
+│
+├── 📄 app.py                          ❌ DEPRECATED - Old monolithic version
+├── 📄 app_new.py                      ✅ MAIN APP - Use this! (Modular version)
+├── 📄 dashboard.html                  ❌ DEPRECATED - Moved to templates/
+├── 📄 main (pintu masuk).py           ❌ DEPRECATED - Moved to esp32/
+├── 📄 main (pintu keluar).py          ❌ DEPRECATED - Moved to esp32/
+├── 📄 get-pip.py                      (Utility file)
+│
+├── 📂 config/                         ⚙️ CONFIGURATION
+│   ├── 📄 __init__.py
+│   └── 📄 database.py                 Database & server config
+│
+├── 📂 models/                         💾 DATABASE LAYER
+│   ├── 📄 __init__.py
+│   └── 📄 database.py                 Database helper functions
+│
+├── 📂 routes/                         🛣️ API ENDPOINTS
+│   ├── 📄 __init__.py
+│   ├── 📄 card_routes.py              Card management (/api/cards/*)
+│   ├── 📄 parking_routes.py           Parking sessions (/api/check_card, /api/record_*)
+│   └── 📄 dashboard_routes.py         Dashboard & stats (/api/dashboard, /api/statistics)
+│
+├── 📂 utils/                          🔧 UTILITIES
+│   ├── 📄 __init__.py
+│   └── 📄 helpers.py                  Helper functions (logging, calculations)
+│
+├── 📂 static/                         📦 STATIC ASSETS
+│   ├── 📂 css/
+│   │   └── 📄 dashboard.css           Dashboard styles
+│   └── 📂 js/
+│       └── 📄 dashboard.js            Dashboard JavaScript logic
+│
+├── 📂 templates/                      🎨 HTML TEMPLATES
+│   ├── 📄 index.html                  API landing page
+│   └── 📄 dashboard.html              Monitoring dashboard
+│
+├── 📂 esp32/                          📟 ESP32 HARDWARE CODE
+│   ├── 📄 README.md                   ESP32 documentation
+│   ├── 📄 main_entry.py               Entry gate controller
+│   └── 📄 main_exit.py                Exit gate controller
+│
+├── 📄 requirements.txt                Python dependencies
+├── 📄 .gitignore                      Git ignore rules
+│
+└── 📚 DOCUMENTATION
+    ├── 📄 README.md                   Project overview
+    ├── 📄 QUICKSTART.md               Quick start guide
+    ├── 📄 STRUCTURE_GUIDE.md          Structure explanation
+    ├── 📄 MIGRATION_GUIDE.md          Migration guide
+    └── 📄 SUMMARY.md                  Project summary
+
+═══════════════════════════════════════════════════════════
+
+📊 STATISTICS:
+   ✅ Total Folders: 8 (config, models, routes, utils, static, templates, esp32)
+   ✅ Total Files: 30+
+   ✅ Python Modules: 9
+   ✅ Documentation: 5 files
+   ✅ Static Assets: 2 (CSS + JS)
+   ✅ Templates: 2 (HTML)
+   ✅ ESP32 Code: 2 (Entry + Exit)
+
+═══════════════════════════════════════════════════════════
+
+🎯 QUICK NAVIGATION:
+
+   Start Here:
+   → python app_new.py
+
+   Edit Config:
+   → config/database.py
+
+   Add API Endpoint:
+   → routes/*.py
+
+   Edit Styles:
+   → static/css/dashboard.css
+
+   Edit Dashboard Logic:
+   → static/js/dashboard.js
+
+   View Dashboard:
+   → http://localhost:5000/dashboard
+
+═══════════════════════════════════════════════════════════
+
+✨ STATUS: FULLY ORGANIZED & READY FOR DEVELOPMENT! ✨
